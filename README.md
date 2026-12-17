@@ -21,7 +21,7 @@ Fluxo:
 2. Lê o arquivo de teste.
 3. Dá uma nota de 0 a 5 para cada critério, citando a linha do arquivo.
 4. Salva um relatório com nota final, tabela de critérios, evidências e plano de melhoria.
-5. Responde no terminal com uma linha: arquivo, nota e classificação.
+5. Responde no terminal com uma linha: Arquivo, nota e classificação.
 
 ## Heurística
 
@@ -63,7 +63,7 @@ cp .env.example .env
 node node agente.js "exemplos/carrinho.api.test.js" 
 ```
 
-## Analizando o Resultado
+## Analisando o Resultado
 
 Após a execução, uma mensagem será apresentada no terminal:
 
