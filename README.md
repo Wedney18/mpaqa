@@ -60,7 +60,7 @@ cp .env.example .env
 ## Uso
 
 ```bash
-node node agente.js "exemplos/carrinho.api.test.js" 
+node agente.js "exemplos/carrinho.api.test.js" 
 ```
 
 ## Analisando o Resultado
